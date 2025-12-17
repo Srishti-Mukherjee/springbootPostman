@@ -1,0 +1,25 @@
+package com.example.demo;
+
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RestController;
+@RestController
+public class HelloController {
+
+	@GetMapping("/hello")
+	public String hello() {
+		return "HEllo I am Raksha";
+	}
+	@GetMapping("/hell")
+	public int Add(int a,int b) {
+		int c=a+b;
+		return  c;
+	}
+	@GetMapping("/hel")
+	public int mul() {
+		int a=3,b=5;
+	
+		int d=a*b;
+		return d;
+	}
+}

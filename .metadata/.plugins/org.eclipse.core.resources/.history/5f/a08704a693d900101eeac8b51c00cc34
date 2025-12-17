@@ -1,0 +1,23 @@
+package com.exa.FirstSpring;
+
+
+import org.springframework.stereotype.Component;
+
+@Component
+
+
+public class Address {
+   int Rollno;
+
+	private String city = "Bangalore";
+	public Address(int Roll) {
+		this.Rollno=Roll;
+	}
+	public int getRoll() {
+		return Rollno;
+	}
+    public String getCity() {
+        return city;
+    }
+}
+

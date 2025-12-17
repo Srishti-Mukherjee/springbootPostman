@@ -1,0 +1,9 @@
+package com.exa.FirstSpring;
+
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+public class DI {
+
+	
+}

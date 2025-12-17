@@ -1,0 +1,24 @@
+package com.cluster;
+
+import org.hibernate.Session;
+import org.hibernate.SessionFactory;
+import org.hibernate.Transaction;
+
+
+public class Demo {
+	public static void main(String[] args) {
+		Employee emp = new Employee();
+		emp.setNme("TCS");
+		emp.setSal(99999999);
+		
+		SessionFactory sf = MyHibernateUtil.getSessionFactory();
+		Session ses = sf.openSession();
+		Transaction tx = ses.getTransaction();
+		tx.begin();
+		ses.save(emp);
+		tx.commit();
+		ses.close();
+		sf.close();
+
+	}
+}

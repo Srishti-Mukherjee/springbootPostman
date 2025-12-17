@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<dirs>
+    <entry loc="/home/labuser/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_22.0.1.v20240426-1149" stamp="1718714651790"/>
+    <entry loc="/usr/lib/jvm/java-17-openjdk-amd64" stamp="1764831909998"/>
+    <entry loc="/home/labuser/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_22.0.1.v20240426-1149/jre" stamp="1718714651790"/>
+    <entry loc="/usr/lib/jvm/java-8-openjdk-amd64" stamp="1764831843364"/>
+    <entry loc="/usr/lib/jvm/openlogic-openjdk-17-hotspot-jre-amd64" stamp="1718714321461"/>
+    <entry loc="/usr/lib/jvm/java-21-openjdk-amd64" stamp="1764831952083"/>
+    <entry loc="/usr/lib/jvm/java-11-openjdk-amd64" stamp="1765266668622"/>
+</dirs>
